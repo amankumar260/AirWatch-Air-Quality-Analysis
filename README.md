@@ -224,7 +224,7 @@ faculty for their guidance and feedback during the development of
 AirWatch. The team also acknowledges the developers and maintainers of
 the open-source Python libraries used in this project.
 
-------------------------------------------------------------------------
+
 
 For academic submission: Clearly identify the supplied dataset as
 synthetic demonstration data unless it has been replaced with verified
